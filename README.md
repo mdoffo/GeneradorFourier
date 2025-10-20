@@ -4,7 +4,7 @@ Este programa es una herramienta interactiva diseñada para visualizar la constr
 
 ## Requisitos
 
-Para ejecutar este programa, necesitas tener Python instalado junto con las siguientes librerías:
+Para ejecutar este programa, necesitas tener Pythonn3.9 instalado junto con las siguientes librerías:
 
 -   `tkinter` (generalmente incluido en la instalación estándar de Python)
 -   `numpy`
@@ -22,7 +22,11 @@ pip install numpy matplotlib
     ```bash
     python generador_fourier.py
     ```
-2.  **Interfaz del Programa:**
+    Puede que arroje un error al ejecutarlo de esa forma, por lo que se recomienda:
+    ```bash
+    python3.9 generador_fourier.py
+    ```
+3.  **Interfaz del Programa:**
     -   **Gráfico Principal:** Muestra la forma de onda resultante.
     -   **Controles (panel izquierdo):**
         -   **Nº de Armónicas:** Un slider para seleccionar cuántas armónicas (componentes sinusoidales) se usarán para construir la señal (de 1 a 9, solo impares).
